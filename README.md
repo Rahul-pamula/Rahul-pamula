@@ -24,7 +24,7 @@
 
   <p><b>Pages from the notebook</b></p>
   <p>
-    <a href="https://github.com/Rahul-pamula/Open_Source_Scout">Open Source Scout</a> &middot;
+    <a href="https://github.com/Rahul-pamula/gitpick">GitPick</a> &middot;
     <a href="https://github.com/Rahul-pamula/ShrFlow">ShrFlow</a> &middot;
     <a href="https://github.com/Rahul-pamula/Email_To_Telebot">Email_To_Telebot</a> &middot;
     <a href="https://github.com/Rahul-pamula/Chatnalyxer">Chatnalyxer</a> &middot;
