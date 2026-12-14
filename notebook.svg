@@ -1,0 +1,18 @@
+<svg width="680" height="26" viewBox="0 0 680 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leftFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0" />
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.6" />
+    </linearGradient>
+    <linearGradient id="rightFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="80" y="13" width="165" height="1" fill="url(#leftFade)" />
+  <text x="340" y="17" text-anchor="middle" fill="#FDE68A" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" letter-spacing="0.5">
+    Pages from the notebook
+  </text>
+  <rect x="435" y="13" width="165" height="1" fill="url(#rightFade)" />
+</svg>
